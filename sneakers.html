@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sneakers | The Signature Soles</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+
+        .hero-section {
+            background: url("tempo.jpg") center/cover no-repeat;
+            height: 500px;
+            position: relative;
+        }
+
+        .hero-overlay {
+            background: rgba(0, 0, 0, 0.6);
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            flex-direction: column;
+        }
+
+        .hero-overlay h1 {
+            font-size: 4rem;
+            font-weight: bold;
+        }
+
+        .card img {
+            height: 250px;
+            object-fit: cover;
+        }
+
+        footer {
+            background-color: #212529;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">The Signature Soles</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link" href="index.html">Home</a>
+                    <a class="nav-link active" href="sneakers.html">Sneakers</a>
+                    <a class="nav-link" href="#">Pricing</a>
+                    <a class="nav-link" href="#">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-overlay">
+            <h1>Our Sneakers</h1>
+            <p>Premium designs made for comfort and style.</p>
+        </div>
+    </section>
+
+    <!-- Sneakers Section -->
+    <section class="container py-5">
+
+        <div class="row g-4">
+
+            <!-- Sneaker 1 -->
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <img src="https://images-wp.stockx.com/news/wp-content/uploads/2018/09/Nike-Air-Max-Uptempo-97-Black-Anthracite.png" class="card-img-top" alt="Tempo Sneaker">
+
+                    <div class="card-body text-center">
+                        <h4 class="card-title">Nike Air Max Uptempo 97 Black Anthracite</h4>
+                        <p class="card-text">
+                            Modern comfort with sleek streetwear energy.
+                        </p>
+
+                        <a href="#" class="btn btn-dark">
+                            View More
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sneaker 2 -->
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <img src="airmaxpillar.jpg" class="card-img-top" alt="Air Max">
+
+                    <div class="card-body text-center">
+                        <h4 class="card-title">Air Max Pillar</h4>
+                        <p class="card-text">
+                            Built for everyday movement and performance.
+                        </p>
+
+                        <a href="#" class="btn btn-dark">
+                            View More
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sneaker 3 -->
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <img src="bojacksons.jpg" class="card-img-top" alt="Bo Jacksons">
+
+                    <div class="card-body text-center">
+                        <h4 class="card-title">Bo Jackson Classics</h4>
+                        <p class="card-text">
+                            A legendary design that never goes out of style.
+                        </p>
+
+                        <a href="#" class="btn btn-dark">
+                            View More
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Sneaker 4 -->
+         <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <img src="https://images.stockx.com/images/Nike-Air-3-Garnett-Home-2015.png?fit=fill&bg=FFFFFF&w=700&h=500&fm=webp&auto=compress&q=90&dpr=2&trim=color&updated_at=1626899396" class="card-img-top" alt="Air Max">
+
+                    <div class="card-body text-center">
+                        <h4 class="card-title">Nike Air 3 Garnett Home (2015)</h4>
+                        <p class="card-text">
+                            Built for everyday movement and performance.
+                        </p>
+
+                        <a href="#" class="btn btn-dark">
+                            View More
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p class="mb-0">
+                © 2026 The Signature Soles. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
